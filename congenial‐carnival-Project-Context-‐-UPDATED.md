@@ -1,10 +1,3 @@
----
-description: 
-globs: 
-alwaysApply: true
----
-# congenial-carnival Project Context - UPDATED
-
 ## 1. Current State of the Codebase
 - This is a greenfield project with sophisticated architectural patterns already established. All features currently implemented in the codebase can be inferred from their UI completeness. New features should follow the established patterns and conventions.
 - **File Organization**: Project uses root-level `/app` and `/components` directories (NOT under `/src`)
