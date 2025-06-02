@@ -1,8 +1,3 @@
----
-description:
-globs:
-alwaysApply: true
----
 # Visual Style Guide: Coaching Platform
 
 ## Core Visual Philosophy
