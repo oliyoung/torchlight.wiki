@@ -1,10 +1,3 @@
----
-description:
-globs:
-alwaysApply: true
----
-# Press Release – For Immediate Release
-
 ## Title:
 Introducing congenial-carnival — An AI-Augmented Coaching Platform That Turns Conversations Into Progress
 
