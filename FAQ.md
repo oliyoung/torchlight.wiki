@@ -1,10 +1,3 @@
----
-description:
-globs:
-alwaysApply: true
----
-# FAQ
-
 ## Who is congenial-carnival for?
 congenial-carnival is built for people who support growth in others: coaches, athletic trainers, mentors, and support professionals. If you work with athletes over time and want a clearer view of their progress, congenial-carnival is for you.
 
