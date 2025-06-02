@@ -1,5 +1,3 @@
-# Visual Style Guide: Coaching Platform
-
 ## Core Visual Philosophy
 Create a warm, personal, and subtly playful interface that feels like a clean coaching journal enhanced with intelligent technology. The design should contrast tech-forward materiality with soft, organic visual language to create a distinctive professional-yet-approachable atmosphere.
 
