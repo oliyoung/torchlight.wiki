@@ -19,12 +19,11 @@
 - [x] **Training Plan Generation** - Create personalized development plans based on individual needs
 - [ ] **Session Analysis & Summarization** - Extract key insights from practice and meeting notes
 - [ ] **Progress Analysis & Pattern Recognition** - Identify trends and potential challenges across sessions
-- [ ] **Voice transcription** for in-session recording
 - [ ] **Automated action item extraction** from session notes/transcripts
 
 ### User Experience Foundation
 - [ ] **Dark mode support**
-- [ ] **Improved mobile responsiveness** 
+- [ ] **Improved mobile responsiveness**
 - [ ] **Onboarding wizard** for new coaches
 - [ ] **Quick-access toolbar** for common actions
 
@@ -47,6 +46,7 @@
 - [ ] **Team creation and management** (organizations, clubs, squads)
 
 ### Enhanced AI Capabilities
+- [ ] **Voice transcription** for in-session recording
 - [ ] **Multi-athlete pattern recognition** - Insights across coach's entire roster
 - [ ] **Risk and opportunity detection** - Early warning systems for challenges or breakthrough moments
 - [ ] **Adaptive plan generation** - Training plans that evolve based on athlete response
