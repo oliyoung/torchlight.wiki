@@ -1,10 +1,3 @@
----
-description:
-globs:
-alwaysApply: true
----
-# Internal Product Narrative (Working Backwards Style)
-
 ## Who is the customer?
 Coaches, trainers, and mentors who support athletes over time and want better systems for capturing insight, planning growth, and measuring outcomes.
 
