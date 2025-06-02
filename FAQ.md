@@ -10,11 +10,10 @@ congenial-carnival is built for people who support growth in others: coaches, at
 
 ## How does the AI help?
 congenial-carnival includes optional tools that help you:
-- Summarize coaching sessions
-- Generate personalized training or development plans
-- Spot recurring themes or roadblocks across sessions
 - Refine goals and make them more actionable
-- Automatically identify key takeaways and action items from sessions
+- Generate personalized training or development plans
+- Summarize coaching sessions and automatically identify key takeaways
+- Spot recurring themes or roadblocks across sessions
 - Suggest relevant AI prompts based on athlete context
 - Proactively flag potential athlete risks or roadblocks
 

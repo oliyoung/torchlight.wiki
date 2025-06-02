@@ -18,11 +18,11 @@ User interviews with coaches and support professionals revealed:
 
 ## What does the customer experience look like?
 - Coach logs in and sees their athlete dashboard
-- Clicks into a session, adds notes, or uploads a transcript
+- Sets or refines goals with AI assistance to make them more actionable and measurable
+- Uses AI to generate a draft training plan based on those goals
+- Conducts sessions and logs notes or uploads transcripts
 - AI extracts key takeaways and suggests action items from the session
-- Tags the goal it supports and sees updated progress, potentially refined with AI assistance
-- Uses the AI helper to generate a draft of next week's plan or analyze progress for recurring themes
-- Reviews AI-suggested prompts or potential athlete risks
+- Reviews progress analysis showing recurring themes and development patterns
 - Moves to the next athlete with confidence and clarity
 
 ## What makes this product different?

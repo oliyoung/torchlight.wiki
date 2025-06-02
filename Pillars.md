@@ -1,59 +1,37 @@
-# AI Integration Framework
+# AI Integration Pillars
 
-This document outlines the four core areas of AI integration in congenial-carnival, designed to enhance coaching effectiveness while maintaining human control and judgment.
+This document outlines the four core areas of AI integration in congenial-carnival, ordered to align with typical coaching workflows.
 
-## 1. Session Analysis & Summarization
+## 1. Goal Refinement & Enhancement
+*First step: Define what you want to achieve*
 
 ### Purpose
-Transform raw session data (notes, transcripts, observations) into structured insights that coaches can quickly review and act upon.
+Help coaches and athletes set more effective, measurable, and achievable goals while maintaining motivation and clear progress markers.
 
 ### Key Capabilities
-- **Automatic Transcript Processing**: Convert audio recordings into searchable text with speaker identification
-- **Key Takeaway Extraction**: Identify the most important moments, breakthroughs, and concerns from each session
-- **Action Item Generation**: Surface specific next steps and commitments made during sessions
-- **Emotional State Recognition**: Detect athlete confidence levels, frustration, motivation changes
-- **Session Theme Identification**: Categorize sessions by focus areas (technical skills, mental game, team dynamics)
+- **SMART Goal Conversion**: Transform vague aspirations into specific, measurable, achievable, relevant, time-bound objectives
+- **Milestone Breakdown**: Divide long-term goals into shorter-term achievements and progress markers
+- **Goal Interconnection Mapping**: Identify how different goals support or conflict with each other
+- **Motivation Alignment**: Suggest goal modifications that better match athlete personality and motivation drivers
+- **Progress Recalibration**: Recommend goal adjustments based on faster or slower than expected development
 
 ### Basketball-Specific Applications
-- Identify specific skills worked on (shooting form, defensive positioning, ball handling)
-- Extract game situation discussions (crunch time performance, leadership moments)
-- Recognize injury concerns or physical limitations mentioned
-- Track recruiting conversation topics and college interest updates
+- Convert "get better at shooting" into specific percentage targets and shot types
+- Break down "earn college scholarship" into measurable recruiting milestones
+- Align individual goals with team success objectives
+- Set position-specific leadership development targets
+- Create academic goals that support athletic eligibility and college recruitment
 
 ### Coach Control Points
-- Coaches review and edit AI-generated summaries before saving
-- Manual tagging system overrides AI categorization when needed
-- Private notes section that AI cannot access or process
+- All goal changes require explicit coach and athlete approval
+- Coaches can lock certain goals from AI modification suggestions
+- Parent/guardian involvement controls for younger athletes
+- Integration with team goals and coaching philosophy
 
 ---
 
-## 2. Progress Analysis & Pattern Recognition
-
-### Purpose
-Analyze athlete development over time to identify trends, predict challenges, and highlight areas of accelerated growth.
-
-### Key Capabilities
-- **Development Trajectory Mapping**: Track skill progression rates and identify acceleration or plateau periods
-- **Cross-Session Pattern Detection**: Spot recurring themes, challenges, or breakthrough moments
-- **Risk Factor Identification**: Flag potential burnout, injury risks, or motivation declines
-- **Strength Recognition**: Highlight areas where athletes are excelling or showing unexpected growth
-- **Comparative Analysis**: Benchmark progress against similar athletes or developmental timelines
-
-### Basketball-Specific Applications
-- Track shooting percentage improvements during training vs. game performance
-- Identify patterns in performance during high-pressure situations
-- Recognize leadership development in team captain candidates
-- Monitor physical development for growth spurts affecting coordination
-- Analyze academic performance impacts on basketball focus
-
-### Coach Control Points
-- Coaches set sensitivity levels for pattern recognition alerts
-- Manual override for AI-flagged concerns that coaches disagree with
-- Privacy controls for sharing pattern insights with parents or other coaches
-
----
-
-## 3. Training Plan Generation
+## 2. Training Plan Generation
+*Second step: Plan how to achieve those goals*
 
 ### Purpose
 Create customized development plans that adapt to individual athlete needs, goals, and current skill levels.
@@ -79,7 +57,34 @@ Create customized development plans that adapt to individual athlete needs, goal
 
 ---
 
-## 4. Goal Refinement & Enhancement
+## 3. Session Analysis & Summarization
+*Third step: Capture and understand what happened*
+
+### Purpose
+Transform raw session data (notes, transcripts, observations) into structured insights that coaches can quickly review and act upon.
+
+### Key Capabilities
+- **Automatic Transcript Processing**: Convert audio recordings into searchable text with speaker identification
+- **Key Takeaway Extraction**: Identify the most important moments, breakthroughs, and concerns from each session
+- **Action Item Generation**: Surface specific next steps and commitments made during sessions
+- **Emotional State Recognition**: Detect athlete confidence levels, frustration, motivation changes
+- **Session Theme Identification**: Categorize sessions by focus areas (technical skills, mental game, team dynamics)
+
+### Basketball-Specific Applications
+- Identify specific skills worked on (shooting form, defensive positioning, ball handling)
+- Extract game situation discussions (crunch time performance, leadership moments)
+- Recognize injury concerns or physical limitations mentioned
+- Track recruiting conversation topics and college interest updates
+
+### Coach Control Points
+- Coaches review and edit AI-generated summaries before saving
+- Manual tagging system overrides AI categorization when needed
+- Private notes section that AI cannot access or process
+
+---
+
+## 4. Progress Analysis & Pattern Recognition
+*Fourth step: Understand trends and development over time*
 
 ### Purpose
 Help coaches and athletes set more effective, measurable, and achievable goals while maintaining motivation and clear progress markers.

@@ -30,7 +30,7 @@
   - Views and manages goals for each athlete, including creating, editing, and tracking goal progress.
   - Reviews or adds session logs, uploads transcripts, and links sessions to goals for context-rich progress tracking.
   - Creates and manages structured training plans, linking them to athletes, goals, and session logs.
-  - Uses built-in AI tools for session summarization, next-step generation, and progress analysis (AI features are implemented in `ai/features/`).
+  - Uses built-in AI tools for goal refinement, training plan generation, session summarization, and progress analysis (AI features are implemented in `ai/features/`).
   - Accesses team management features: creating teams, assigning athletes and coaches, and viewing team dashboards (planned).
   - Experiences a modern, responsive, and accessible UI with dark mode support and mobile-friendly layouts.
   - All flows are designed for clarity, quick navigation, and actionable insights, with future extensibility for notifications, chat, and integrations.
