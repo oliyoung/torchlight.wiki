@@ -1,8 +1,3 @@
----
-description:
-globs:
-alwaysApply: false
----
 # Areas Needing Clarification
 
 Based on the current understanding of the congenial-carnival project, the following areas still require further definition or documentation as development progresses:
